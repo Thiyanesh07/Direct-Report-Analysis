@@ -1,0 +1,4 @@
+langchain
+matplotlib
+seaborn
+-e .

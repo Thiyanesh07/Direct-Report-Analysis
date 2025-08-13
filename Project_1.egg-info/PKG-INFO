@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: Project-1
+Version: 0.0.1
+Author: thiyanesh
+Author-email: thiyanesh7777@gmail.com
+Requires-Dist: langchain
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
